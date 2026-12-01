@@ -1,0 +1,4 @@
+node_modules/
+.tether/
+plugin/build/
+tether.local.json

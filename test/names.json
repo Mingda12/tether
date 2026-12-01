@@ -1,0 +1,43 @@
+{
+  "about": "Shared by src/codec.ts and plugin/src/Tether/Names.luau: each row is [name, kind, syncs].",
+  "names": [
+    ["PartyManager", "Module", true],
+    ["Server", "Server", true],
+    ["Client", "Local", true],
+    ["Foo.server", "Module", false],
+    ["Foo.server", "Server", true],
+    ["Foo.server", "Folder", true],
+    ["Config.v2", "Module", true],
+    ["init", "Module", false],
+    ["Init", "Folder", false],
+    ["a/b", "Module", false],
+    ["what?", "Folder", false],
+    ["trailing.", "Module", false],
+    ["trailing ", "Folder", false],
+    [".hidden", "Folder", false],
+    ["CON", "Module", false],
+    ["com1.luau", "Module", false],
+    ["Console", "Module", true],
+    ["~tether-12", "Module", false],
+    ["", "Folder", false],
+    ["Ünïcödé", "Module", true],
+    ["Space Name", "Module", true],
+    ["Del\u007fName", "Module", false],
+    ["ééééééééééééééééééééééééééééééééééééééééééééééééééé", "Module", false],
+    ["éééééééééééééééééééééééééééééééééééééééééééééééééé", "Module", true]
+  ],
+  "files": [
+    ["PartyManager.luau", "PartyManager", "Module"],
+    ["Server.server.luau", "Server", "Server"],
+    ["Client.local.luau", "Client", "Local"],
+    ["Tool.client.luau", "Tool", "Client"],
+    ["Old.legacy.luau", "Old", "Legacy"],
+    ["P.plugin.luau", "P", "Plugin"],
+    ["Mod.lua", "Mod", "Module"],
+    ["Config.v2.luau", "Config.v2", "Module"],
+    ["init.server.luau", "init", "Server"],
+    ["README.md", null, null],
+    [".luau", null, null],
+    [".server.luau", ".server", "Module"]
+  ]
+}

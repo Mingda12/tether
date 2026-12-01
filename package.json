@@ -1,0 +1,35 @@
+{
+  "name": "tether",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two-way sync between Roblox Studio and a git checkout",
+  "type": "module",
+  "bin": {
+    "tether": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build:plugin": "node plugin/build.mjs",
+    "lint:plugin": "stylua --config-path plugin/stylua.toml --check plugin/src test/luau"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "keywords": [
+    "roblox",
+    "studio",
+    "sync",
+    "git",
+    "luau"
+  ]
+}
